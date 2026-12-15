@@ -1,3 +1,21 @@
+## [0.7.2] - 2026-12-15
+
+### 🐛 Bug Fixes
+
+- Correct detection and loading of stored cells and trees ([#65](https://github.com/astrosocket/packingcubes/issues/65)) ([35d1a3d](https://github.com/astrosocket/packingcubes/commit/35d1a3de1100f12015696cc042d4c6bf4356d68a))
+
+### 💼 Other
+
+- *(deps)* Bump prefix-dev/setup-pixi ([c924514](https://github.com/astrosocket/packingcubes/commit/c9245146fa436a3d866a29d6e51a1bbc97a3abe6))
+- *(deps)* Bump stefanzweifel/git-auto-commit-action ([cd2890b](https://github.com/astrosocket/packingcubes/commit/cd2890b6a2426e47806cb2dcaa879853b924a32a))
+
+### ⚙️ Miscellaneous Tasks
+
+- *(deps)* Update ci dependencies ([62be8c6](https://github.com/astrosocket/packingcubes/commit/62be8c6f3a95ced71ef3e25b0396566ee173aed0))
+
+### 🛡️ Security
+
+- *(deps)* Bump stefanzweifel/git-auto-commit-action from 7.2.0 to 7.2.1 in the dependencies group ([#63](https://github.com/astrosocket/packingcubes/issues/63)) ([49df782](https://github.com/astrosocket/packingcubes/commit/49df7827bca491031fc1340c8999e53a22e2ec33))
 ## [0.7.1] - 2026-10-30
 
 ### 🚀 Features
