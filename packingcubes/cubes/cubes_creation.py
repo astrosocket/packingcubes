@@ -50,6 +50,7 @@ from packingcubes.octree import _DEFAULT_PARTICLE_THRESHOLD
 from packingcubes.packed_tree import (
     PackedTree,
 )
+from packingcubes.cubes.particle_cubes import pad_index
 
 LOGGER = logging.getLogger(__name__)
 
@@ -419,7 +420,7 @@ def load_cubes(
                 cube_trees = []
                 LOGGER.debug(f"Loading cells+trees for {pt}")
                 for i in range(number):
-                    tree_ds = trees[f"tree_{i}"]
+                    tree_ds = trees[f"tree_{pad_index(i,number)}"]
                     tree = np.empty(
                         tree_ds.shape,
                         dtype=tree_ds.dtype,
