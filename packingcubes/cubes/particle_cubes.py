@@ -949,7 +949,7 @@ def _can_load(
     dataset: str | Path | MultiParticleDataset | h5py.File | Any,
 ) -> Path | None:
     dataset_file = None
-    if isinstance(dataset, HDF5Dataset) and "Cells" in dataset._top_level_groups:
+    if isinstance(dataset, HDF5Dataset) and "cells" in dataset._top_level_groups:
         dataset_file = dataset.sorted_filepath
     elif isinstance(dataset, h5py.File):
         dataset_file = dataset.filename

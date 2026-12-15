@@ -37,6 +37,7 @@ from packingcubes.cubes.multi_cubes import MultiCubes
 from packingcubes.cubes.particle_cubes import (
     ParticleCubes,
     has_cells,
+    pad_index,
 )
 from packingcubes.data_objects import (
     DataContainer,
@@ -419,7 +420,7 @@ def load_cubes(
                 cube_trees = []
                 LOGGER.debug(f"Loading cells+trees for {pt}")
                 for i in range(number):
-                    tree_ds = trees[f"tree_{i}"]
+                    tree_ds = trees[f"tree_{pad_index(i, number)}"]
                     tree = np.empty(
                         tree_ds.shape,
                         dtype=tree_ds.dtype,
